@@ -53,12 +53,8 @@ docker run -i --rm goodsqc-mcp-server
 ## Official Links & Open Data
 
 - **Main QC Finder Platform:** https://www.goodsqc.com/
-- 
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=io.github.goodsqc/goodsqc-mcp-server (`io.github.goodsqc/goodsqc-mcp-server`)
-- 
 - **Chrome Web Store Extension:** https://chromewebstore.google.com/detail/goodsqc-qc-finder/hbobfjacmcdlgopnhjmanhlkllmpllka
-
-
 - **Documentation & Interactive Link Parser:** https://goodsqc.github.io/
 - **Browser Extension (Chrome / Firefox / Edge):** https://github.com/goodsqc/goodsqc-browser-extension
 - **Open-Source JS/Python Link Parser:** https://github.com/goodsqc/china-shopping-link-parser
