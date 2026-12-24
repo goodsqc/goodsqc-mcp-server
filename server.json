@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.goodsqc/goodsqc-mcp-server",
+  "title": "GoodsQC — Warehouse QC Photo Finder & Link Parser MCP",
+  "description": "Read-only Model Context Protocol (MCP) server for parsing Taobao, Weidian, 1688, and shopping-agent URLs, querying pre-shipment warehouse QC benchmarks, and building GoodsQC photo lookup links.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.goodsqc.com/",
+  "repository": {
+    "url": "https://github.com/goodsqc/goodsqc-mcp-server",
+    "source": "github"
+  }
+}
